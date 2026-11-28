@@ -1,0 +1,23 @@
+{
+  "name": "mineflayer-roblox-unity-bridge",
+  "version": "1.0.0",
+  "description": "Serveur Node.js unifié : Bridge Mineflayer <-> Roblox + WebSocket Unity",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mineflayer": "^4.20.1",
+    "mineflayer-pathfinder": "^2.4.5",
+    "minecraft-data": "^3.75.0",
+    "prismarine-item": "^1.16.1",
+    "prismarine-viewer": "^1.29.1",
+    "vec3": "^0.1.10",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC"
+}
